@@ -4,7 +4,7 @@ Welcome Teammates!
 
 2. Checkout the develop branch (that's the base branch before production) : `git checkout develop`
 
-3. Update with upstream develop: `git pull upstream master`
+3. Update with upstream develop: `git pull upstream develop`
 
 4. Create a new branch with this naming convention: `git checkout -b myname-name-of-the-task`
 
